@@ -50,10 +50,10 @@ void walkBookLL(BookLL *ll, void fn(Book)) {
 void printBook(Book book) {
     printf("================================\n");
     printf("TITLE: %s\n", book.name);
-    printf("PRICE: $%d.%d\n", book.priceCents / 100, book.priceCents % 100);
+    printf("PRICE: $%d.%.2d\n", book.priceCents / 100, book.priceCents % 100);
     printf("PAGE COUNT: %d\n", book.pageCount);
     printf("LANGUAGE: %s\n", book.language);
-    printf("WEIGHT: %fg\n", book.weight);
+    printf("WEIGHT: %.2fkg\n", book.weight);
     printf("PUBLISHED IN %d\n", book.publishYear);
     printf("================================\n");
 }
